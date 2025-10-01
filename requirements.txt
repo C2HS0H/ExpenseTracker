@@ -1,0 +1,13 @@
+ttkbootstrap
+sv-ttk
+tkcalendar
+babel
+requests
+pandas
+matplotlib
+scikit-learn
+numpy
+statsmodels
+prophet
+cmdstanpy
+pystan 
